@@ -1,129 +1,16 @@
-Chox — Founder & Systems Architect
+![Amine Khodja | CHOX — Founder · AI Business Architect. Intelligence with purpose.](github.png)
 
-I am building Ghost AI: a multi-product AI infrastructure company focused on autonomous systems, safety gates, execution workflows, and law-bound AI operations.
+I build software for teams that collect information in the field and make decisions in the office. My aim is to catch missing evidence while someone can still fix it on site.
 
-My work sits at the intersection of:
+### What I’m working on
 
-* AI operating systems
-* agent safety and trust infrastructure
-* multi-agent orchestration
-* developer tools
-* execution governance
-* product systems for founders and builders
+- **Field operations** · Can a technician tell which parts of a job report still need confirmation before leaving a site?
+- **Request handling** · How can a team distinguish a proposed match from a resolved request?
 
-I do not build agents only to act faster.
-I build systems that help agents act safely, visibly, and within rules.
+### Engineering evidence
 
-⸻
+[AI Verify](https://github.com/chox-cell/ai-verify/blob/dde1edfccd85ba9e0a081c492529124bd5392a58/index.js) checks webpage markup. In a local comparison, the tool flagged a missing JSON-LD script, then detected one after I added it. A reviewer still needs to check what the script says.
 
-Current Focus
+### Work with me
 
-Ghost AI
-
-A platform ecosystem for AI-powered products, automation, creative systems, and business operating layers.
-
-Ghost AI is designed as a shared infrastructure layer behind multiple products, including agency workflows, creator tools, and future concierge-style automation.
-
-Sentinel Alpha / BeezShield
-
-A pre-execution risk decision layer for autonomous agents interacting with onchain contracts and assets.
-
-Sentinel Alpha is focused on one core question:
-
-Should this agent execute this action now?
-
-Current direction:
-
-* pre-execution risk decisions
-* allow / review / block policy assistance
-* x402-gated API access
-* ERC-8004 identity alignment
-* AgentKit-style integration examples
-* local fixture evaluation and conservative signal reporting
-
-Sentinel Alpha follows a simple doctrine:
-
-BeezShield builds guardians, not traders.
-
-System-19
-
-A governance and control framework for building law-bound AI systems.
-
-System-19 is designed around guardrails, review gates, quality control, and execution discipline for multi-agent workflows.
-
-NEX
-
-An execution and command-layer concept for coordinating complex AI workflows, builder agents, and structured product operations.
-
-Master Frame Protocol
-
-A doctrine and architecture layer for building long-term AI systems with memory discipline, product clarity, and operational control.
-
-⸻
-
-Builder Philosophy
-
-I believe the next generation of AI products will not be judged only by how powerful their agents are.
-
-They will be judged by whether those agents can:
-
-* understand intent
-* respect boundaries
-* explain decisions
-* avoid unsafe execution
-* coordinate with other systems
-* leave an auditable trail
-* scale without losing control
-
-My focus is to build the infrastructure around that future.
-
-⸻
-
-Operating Principles
-
-* Guardians before autonomy — agents should not execute blind.
-* Truth over hype — live capabilities and roadmap ideas must stay clearly separated.
-* Execution beats theory — every system should move toward a working artifact.
-* Safety is architecture — security should be built into the workflow, not patched on later.
-* One source of truth — roadmaps, claims, and product state must stay aligned.
-* Founder speed with system discipline — move fast, but do not corrupt the core.
-
-⸻
-
-Projects
-
-Project	Focus
-Ghost AI	AI platform ecosystem and product infrastructure
-Sentinel Alpha / BeezShield	Pre-execution risk decisions for autonomous agents
-System-19	Governance and guardrails for AI systems
-NEX	Execution coordination and command workflow concepts
-Master Frame Protocol	Long-term doctrine for building controlled AI systems
-
-⸻
-
-Current Direction
-
-I am currently focused on turning Sentinel Alpha into a practical safety layer for builders working with:
-
-* Base
-* AgentKit-style agents
-* x402-gated APIs
-* onchain contract interactions
-* autonomous execution workflows
-
-The near-term goal is simple:
-
-Make it easy for builders to add a risk check before an agent executes.
-
-⸻
-
-Contact
-
-* GitHub: @chox-cell
-* Website :  https://chox.ghost-ai.studio/
-
-⸻
-
-Note
-
-Some projects listed here are active builds. Some are early-stage architecture tracks. I keep claims conservative and separate what is live from what is still being designed.
+I’m interested in pilot projects with operators, engineers and industrial partners. [Tell me about a handoff your team has to repeat](https://www.linkedin.com/in/amine-khodja-4ba951311) or [visit my website](https://chox-profile.vercel.app/).
